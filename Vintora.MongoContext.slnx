@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="MongoTest/MongoTest.csproj" Id="c23480ff-b4ea-496e-812e-75791a78e098" />
+    <Project Path="src/Vintora.MongoContext/Vintora.MongoContext.csproj" />
+  </Folder>
+</Solution>
